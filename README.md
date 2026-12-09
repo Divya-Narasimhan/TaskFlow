@@ -43,17 +43,17 @@ No package installation or build step is required. Task data is stored in the br
 
 ## Screenshots
 
-### Dashboard
+### TaskFlow Desktop Dashboard
 
-![TaskFlow desktop dashboard showing the sidebar, task statistics, and all tasks](./screenshots/dashboard.png)
+![TaskFlow Desktop Dashboard](./screenshots/dashboard.png)
 
-### Add Task
+### Add Task Dialog
 
-![TaskFlow Add Task dialog on the desktop dashboard](./screenshots/add-task.png)
+![Add Task Dialog](./screenshots/add-task.png)
 
-### Delete confirmation
+### Delete Confirmation Dialog
 
-![TaskFlow delete confirmation dialog on the desktop dashboard](./screenshots/delete-confirmation.png)
+![Delete Confirmation Dialog](./screenshots/delete-confirmation.png)
 
 ## Future improvements
 
