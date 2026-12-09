@@ -27,7 +27,7 @@ TaskFlow/
 ├── index.html   # Semantic page structure and dialogs
 ├── style.css    # Dashboard styling and responsive layouts
 ├── script.js    # Task behavior, rendering, and persistence
-├── screenshots/
+├── Screenshots/
 │   ├── dashboard.png
 │   ├── add-task.png
 │   └── delete-confirmation.png
@@ -45,15 +45,15 @@ No package installation or build step is required. Task data is stored in the br
 
 ### TaskFlow Desktop Dashboard
 
-![TaskFlow Desktop Dashboard](./screenshots/dashboard.png)
+![TaskFlow Desktop Dashboard](./Screenshots/dashboard.png)
 
 ### Add Task Dialog
 
-![Add Task Dialog](./screenshots/add-task.png)
+![Add Task Dialog](./Screenshots/add-task.png)
 
 ### Delete Confirmation Dialog
 
-![Delete Confirmation Dialog](./screenshots/delete-confirmation.png)
+![Delete Confirmation Dialog](./Screenshots/delete-confirmation.png)
 
 ## Future improvements
 
